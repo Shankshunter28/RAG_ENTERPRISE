@@ -15,7 +15,6 @@ A production-grade, enterprise-level RAG system built with **LangGraph**, **Port
 
 ---
 
-## Agent Intelligence Flow
 
 ```mermaid
 graph TD
